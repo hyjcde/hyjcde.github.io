@@ -1,5 +1,8 @@
-
 .DS_Store
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
 /.idea/inspectionProfiles/profiles_settings.xml
 /.idea/.gitignore
 /.idea/misc.xml

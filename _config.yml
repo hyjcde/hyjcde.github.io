@@ -68,8 +68,9 @@ sass:
   style: compressed
 
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
+
+# Blog Atom/RSS feed disabled (research homepage; avoids raw feed.xml UX)
 
 include: [_pages]
 exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock", "package-lock.json", "assets/css/sass/"]
