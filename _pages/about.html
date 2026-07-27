@@ -38,13 +38,21 @@ permalink: about:output_ext
       {% endif %}
       </ul>
     </section> <!-- End About Body-->
-    <section style="margin-top:10vh; width: 33rem; height: 46rem; ">
-      <iframe src="/yjhuang_cv.pdf?v=20260727" width="100%" height="100%" style="">
+    <section class="cv-embed">
+      <p class="cv-embed__link">
+        <a href="/yjhuang_cv.pdf?v=20260727c" target="_blank" rel="noopener">Download CV (PDF)</a>
+      </p>
+      <iframe
+        class="cv-embed__frame"
+        src="/yjhuang_cv.pdf?v=20260727c#toolbar=1&navpanes=0&view=FitH"
+        title="Yijun Huang CV">
       </iframe>
     </section>
-    <section style="margin-top:10vh; width: 33rem; height: 46rem; text-align: center;">
-      <div style="text-align: center;margin-bottom: 20px;"> Here to read the latest group meet up archive: </div>
-      <iframe src="https://onedrive.live.com/embed?cid=0FB55663048A4742&amp;resid=FB55663048A4742%211376&amp;authkey=AKfjN27XWNBu2Hs&amp;em=2&amp;wdAr=1.7777777777777777" width="720px" height="520px" frameborder="0">这是嵌入 <a target="_blank" href="https://office.com">Microsoft Office</a> 演示文稿，由 <a target="_blank" href="https://office.com/webapps">Office</a> 提供支持。</iframe>
+    <section class="meetup-embed">
+      <div class="meetup-embed__label">Here to read the latest group meet up archive:</div>
+      <div class="meetup-embed__frame-wrap">
+        <iframe src="https://onedrive.live.com/embed?cid=0FB55663048A4742&amp;resid=FB55663048A4742%211376&amp;authkey=AKfjN27XWNBu2Hs&amp;em=2&amp;wdAr=1.7777777777777777" frameborder="0" title="Group meetup archive">这是嵌入 <a target="_blank" href="https://office.com">Microsoft Office</a> 演示文稿，由 <a target="_blank" href="https://office.com/webapps">Office</a> 提供支持。</iframe>
+      </div>
     </section>
 
   </div> <!-- End About Container -->

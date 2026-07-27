@@ -1760,13 +1760,62 @@ img + small, img + br + small {
 
 /* = = = = = = = = = = About Page  = = = = = = = = = = */
 .small-wrapper {
-  width: 700px;
-  max-width: 90%;
+  width: 900px;
+  max-width: 94%;
   margin: 0 auto;
 }
 
 .about-container {
   margin: 100px 0 100px;
+}
+
+.cv-embed {
+  margin-top: 4rem;
+  width: 100%;
+}
+
+.cv-embed__link {
+  text-align: center;
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+}
+
+.cv-embed__frame {
+  display: block;
+  width: 100%;
+  min-height: 1200px;
+  height: 85vh;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  background: #f7f7f7;
+}
+
+.meetup-embed {
+  margin-top: 4rem;
+  width: 100%;
+  text-align: center;
+}
+
+.meetup-embed__label {
+  margin-bottom: 1rem;
+}
+
+.meetup-embed__frame-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  overflow: hidden;
+}
+
+.meetup-embed__frame-wrap iframe {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .about-header {

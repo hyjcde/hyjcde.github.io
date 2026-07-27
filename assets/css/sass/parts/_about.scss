@@ -1,11 +1,57 @@
 .small-wrapper {
-  width: 700px;
-  max-width: 90%;
+  width: 900px;
+  max-width: 94%;
   margin: 0 auto;
 }
 
 .about-container {
   margin: 100px 0 100px;
+}
+
+.cv-embed {
+  margin-top: 4rem;
+  width: 100%;
+
+  &__link {
+    text-align: center;
+    margin: 0 0 1rem;
+    font-size: 0.95rem;
+  }
+
+  &__frame {
+    display: block;
+    width: 100%;
+    min-height: 1200px;
+    height: 85vh;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+    background: #f7f7f7;
+  }
+}
+
+.meetup-embed {
+  margin-top: 4rem;
+  width: 100%;
+  text-align: center;
+
+  &__label {
+    margin-bottom: 1rem;
+  }
+
+  &__frame-wrap {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; // 16:9
+    overflow: hidden;
+
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  }
 }
 
 .about-header {
