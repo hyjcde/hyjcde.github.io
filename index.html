@@ -19,8 +19,6 @@ title: Home
       <ul class="rh-links">
         <li><a href="mailto:{{ R.email }}"><i class="fa fa-envelope-o" aria-hidden="true"></i> Email</a></li>
         <li><a href="{{ R.cv_pdf }}" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> CV</a></li>
-        {% if R.github %}<li><a href="https://github.com/{{ R.github }}" target="_blank" rel="noopener"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a></li>{% endif %}
-        {% if site.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.linkedin }}" target="_blank" rel="noopener"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>{% endif %}
         {% if R.scholar and R.scholar != '' %}<li><a href="https://scholar.google.com/citations?user={{ R.scholar }}" target="_blank" rel="noopener"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Scholar</a></li>{% endif %}
         {% if R.orcid and R.orcid != '' %}<li><a href="https://orcid.org/{{ R.orcid }}" target="_blank" rel="noopener">ORCID</a></li>{% endif %}
       </ul>
