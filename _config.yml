@@ -26,7 +26,7 @@ highlight_theme: syntax-base16.monokai.dark # select a dark theme for the code h
 # Author settings
 author: Huang Yijun # add your name
 author-pic: Myself_Neon_grey.jpg
-about-author: Yijun Huang is a current Ph.D. student in the Department of Mechanical and Automation Engineering (MAE) at The Chinese University of Hong Kong (CUHK), where under the guidance of Prof. Ben M. Chen, he dedicates his research to the pioneering integration of Large Language Models (LLMs) and Artificial Intelligence Generated Content (AIGC) into digital twins.
+about-author: Yijun Huang is a Ph.D. candidate in the Department of Mechanical and Automation Engineering (MAE) at The Chinese University of Hong Kong (CUHK), advised by Prof. Ben M. Chen. His research focuses on LLM agents, retrieval-augmented systems, and digital twins for cyber-physical applications in the built environment.
 # Contact links
 email: yjhuang@link.cuhk.edu.hk # Add your Email address
 phone: 13960971312# Add your Phone number
