@@ -1,9 +1,9 @@
 # Site settings
-title: Yijun Huang's Homepage
-description: 'Knowledge makes humble, ignorance makes proud.' # this means to ignore newlines until "baseurl:"
+title: Yijun Huang
+description: 'Ph.D. candidate at CUHK MAE — LLM agents, digital twins, and cyber-physical AI for the built environment.'
 permalink: ':title:output_ext'
-baseurl: "/hyjcde.github.io" # the subpath of your site, e.g. /blog
-url: "https://hyjcde.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: ""
+url: "https://www.yjhuang.net"
 logo: "/assets/img/branding/MVM-logo-full.svg"
 logo-icon: "/assets/img/branding/hyjcde-symbol.png"
 logo-icon-SEO: "/assets/img/branding/hyjcde-symbol.png" # must be a non SVG file
@@ -24,18 +24,15 @@ logo-dark: "/assets/img/branding/MVM-logo-full-dark.svg"
 highlight_theme: syntax-base16.monokai.dark # select a dark theme for the code highlighter if needed
 
 # Author settings
-author: Huang Yijun # add your name
+author: Yijun Huang
 author-pic: Myself_Neon_grey.jpg
 about-author: Yijun Huang is a Ph.D. candidate in the Department of Mechanical and Automation Engineering (MAE) at The Chinese University of Hong Kong (CUHK), advised by Prof. Ben M. Chen. His research focuses on LLM agents, retrieval-augmented systems, and digital twins for cyber-physical applications in the built environment.
 # Contact links
-email: yjhuang@link.cuhk.edu.hk # Add your Email address
-phone: 13960971312# Add your Phone number
-website: https://github.com/hyjcde # Add your website
-linkedin: hyjcde # Add your Linkedin handle
-github: hyjcde # Add your Github handle
-twitter: '@jackforreal' # Add your Twitter handle
-bandcamp: hyjcde # Add your Bandcamp username
-stackoverflow: stackoverflow # Add your stackoverflow account
+email: yjhuang@link.cuhk.edu.hk
+website: https://www.yjhuang.net
+linkedin: hyjcde
+github: hyjcde
+# twitter / bandcamp / stackoverflow intentionally unset
 
 # Newsletter
 mailchimp: "https://github.us1.list-manage.com/subscribe/post?u=8ece198b3eb260e6838461a60&amp;id=397d90b5f4"
@@ -48,9 +45,7 @@ comments_curtain: yes # leave empty to show the disqus embed directly
 analytics: G-R8SZS2YBZK
 fbadmin: ar.maybach
 
-# Paginate
-paginate: 6
-paginate_path: 'page:num'
+# Blog listing uses archive.html (research home is index)
 words_per_minute: 200
 
 # Build settings
@@ -73,7 +68,6 @@ sass:
   style: compressed
 
 plugins:
-  - jekyll-paginate
   - jekyll-feed
   - jekyll-sitemap
 

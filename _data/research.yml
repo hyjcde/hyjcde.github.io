@@ -1,0 +1,49 @@
+# Academic homepage content — edit here, not in HTML
+title: Ph.D. Candidate
+affiliation: Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong (CUHK)
+advisor: Prof. Ben M. Chen
+email: yjhuang@link.cuhk.edu.hk
+cv_pdf: /yjhuang_cv.pdf?v=20260727c
+scholar: # optional Google Scholar user id, e.g. XXXXXXX
+orcid: # optional ORCID id
+github: hyjcde
+website: https://www.yjhuang.net
+
+interests:
+  - LLM agents & retrieval-augmented generation for cyber-physical systems
+  - Digital twins for the built environment and infrastructure inspection
+  - Embodied AI / UAV systems for sensing, monitoring, and decision support
+  - Trustworthy AI pipelines connecting models, simulation, and field data
+
+news:
+  - date: Jul 2026
+    text: Best Poster Presentation at Nexus Forum 2026 (Oxford) for HEAT-DT.
+  - date: 2025–2026
+    text: Indoor & Outdoor Competition Champion (Team CWT United), IMAV 2025.
+  - date: 2025
+    text: Best Student Paper Award, IEEE ICCA 2025 (DefectGPT).
+
+selected_publications:
+  - authors: "Y. Huang, Y. Li, J. Zhang, X. Chen, A. Lam, M.J. Skibniewski, B.M. Chen"
+    title: "Asset-Centric and Propagation-Aware Retrieval-Augmented Generation for Building Defect Diagnosis and Asset Maintenance Decision Support"
+    venue: "Automation in Construction (under review), 2026"
+  - authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
+    title: "Harnessing LLM-based multi-agent framework for scenario-aware building energy and environmental modelling"
+    venue: "Engineering Applications of Artificial Intelligence (under review), 2026"
+  - authors: "Y. Huang, J. Zhang, X. Chen, A. Lam, B.M. Chen"
+    title: "DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics"
+    venue: "IEEE ICCA 2025 — Best Student Paper Award"
+  - authors: "B. Zhao, J. Zhang, Y. Huang, X. Chen, B.M. Chen"
+    title: "From instance segmentation to physical quantification: High-resolution UAV-based dataset for facade defect assessment"
+    venue: "Automation in Construction, 2026"
+  - authors: "Q.G. Duan, B. Zhao, M. Han, Y. Huang, B.M. Chen"
+    title: "FHGS: Feature-Homogenized Gaussian Splatting"
+    venue: "NeurIPS 2025"
+  - authors: "Y. Huang, J. Zhang, X. Chen, A.H.F. Lam, B.M. Chen"
+    title: "From Simulation to Prediction: Enhancing Digital Twins with Advanced Generative AI Technologies"
+    venue: "IEEE ICCA 2024"
+
+teaching:
+  - "MAEG 4060 Virtual Reality Systems and Applications (TA), CUHK, 2023–2026"
+  - "ENGG 1910 Demystifying Artificial Intelligence (TA), CUHK, 2023–2026"
+  - "MAEG 5720 Computer Vision in Practice (TA), CUHK, 2023–2024"
