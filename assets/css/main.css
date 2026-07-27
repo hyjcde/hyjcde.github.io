@@ -1770,7 +1770,7 @@ img + small, img + br + small {
 }
 
 .cv-embed {
-  margin-top: 4rem;
+  margin-top: 1rem;
   width: 100%;
 }
 
@@ -1778,6 +1778,14 @@ img + small, img + br + small {
   text-align: center;
   margin: 0 0 1rem;
   font-size: 0.95rem;
+}
+
+.research-home .cv-embed {
+  margin-top: 0.75rem;
+}
+
+.research-home .meetup-embed {
+  margin-top: 0.75rem;
 }
 
 .cv-embed__frame {

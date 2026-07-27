@@ -3,71 +3,9 @@ layout: menu-page
 title: Home
 ---
 {% include calculate_relative_base.html %}
-{% assign R = site.data.research %}
 
 <div class="research-home">
-  <section class="rh-hero">
-    <div class="rh-hero__photo">
-      <img src="{{ relativebase }}assets/img/{{ site.author-pic }}" alt="{{ site.author }}">
-    </div>
-    <div class="rh-hero__text">
-      <h1 class="rh-hero__name">Yijun Huang</h1>
-      <p class="rh-hero__role">{{ R.title }}</p>
-      <p class="rh-hero__aff">{{ R.affiliation }}</p>
-      <p class="rh-hero__advisor">Advisor: {{ R.advisor }}</p>
-      <p class="rh-hero__bio">{{ site.about-author }}</p>
-      <ul class="rh-links">
-        <li><a href="mailto:{{ R.email }}"><i class="fa fa-envelope-o" aria-hidden="true"></i> Email</a></li>
-        <li><a href="{{ R.cv_pdf }}" target="_blank" rel="noopener"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> CV</a></li>
-        {% if R.scholar and R.scholar != '' %}<li><a href="https://scholar.google.com/citations?user={{ R.scholar }}" target="_blank" rel="noopener"><i class="fa fa-graduation-cap" aria-hidden="true"></i> Scholar</a></li>{% endif %}
-        {% if R.orcid and R.orcid != '' %}<li><a href="https://orcid.org/{{ R.orcid }}" target="_blank" rel="noopener">ORCID</a></li>{% endif %}
-      </ul>
-    </div>
-  </section>
-
-  <section class="rh-section">
-    <h2>Research Interests</h2>
-    <ul class="rh-interests">
-      {% for item in R.interests %}
-      <li>{{ item }}</li>
-      {% endfor %}
-    </ul>
-  </section>
-
-  <section class="rh-section">
-    <h2>News</h2>
-    <ul class="rh-news">
-      {% for item in R.news %}
-      <li><span class="rh-news__date">{{ item.date }}</span> {{ item.text }}</li>
-      {% endfor %}
-    </ul>
-  </section>
-
-  <section class="rh-section" id="publications">
-    <h2>Selected Publications</h2>
-    <ol class="rh-pubs">
-      {% for p in R.selected_publications %}
-      <li>
-        <span class="rh-pubs__authors">{{ p.authors | replace: 'Y. Huang', '<b>Y. Huang</b>' }}</span>.
-        “{{ p.title }},”
-        <span class="rh-pubs__venue">{{ p.venue }}</span>.
-      </li>
-      {% endfor %}
-    </ol>
-    <p class="rh-more">
-      Full list in the <a href="{{ R.cv_pdf }}" target="_blank" rel="noopener">CV (PDF)</a>
-      · <a href="{{ relativebase }}about.html">About</a>
-    </p>
-  </section>
-
-  <section class="rh-section">
-    <h2>Teaching</h2>
-    <ul class="rh-teaching">
-      {% for item in R.teaching %}
-      <li>{{ item }}</li>
-      {% endfor %}
-    </ul>
-  </section>
+  {% include research-profile.html %}
 
   <section class="rh-section rh-section--blog">
     <h2>Notes &amp; Writing</h2>
