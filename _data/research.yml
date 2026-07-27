@@ -3,10 +3,11 @@ title: Ph.D. Candidate
 affiliation: Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong (CUHK)
 advisor: Prof. Ben M. Chen
 email: yjhuang@link.cuhk.edu.hk
-cv_pdf: /Yijun_Huang_CV.pdf?v=20260727f
-cv_pdf_zh: /黄逸君_简历.pdf?v=20260727f
-scholar: # optional Google Scholar user id, e.g. XXXXXXX
-orcid: # optional ORCID id
+cv_pdf: /Yijun_Huang_CV.pdf?v=20260727g
+cv_pdf_zh: /Yijun_Huang_CV_zh.pdf?v=20260727g
+cv_pdf_zh_label: 黄逸君_简历.pdf
+scholar: ""
+orcid: ""
 website: https://www.yjhuang.net
 
 interests:
