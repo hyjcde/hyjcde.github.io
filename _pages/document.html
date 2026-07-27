@@ -5,38 +5,20 @@ permalink: documents:output_ext
 ---
 {% include calculate_relative_base.html %}
 {% include escape-404.html %}
+{% assign R = site.data.research %}
 
-<div class="small-wrapper">
-  <div class="about-container">
-
-    <section class="about-body">
-      <ul class="contact-list">
-        {% if site.email %}
-        <li class="email"><a class="email" href="mailto:{{site.email}}"><i class="fa fa-envelope-o"></i></a></li>
-        {% endif %}
-      </ul>
-    </section> <!-- End About Body-->
-    <section class="cv-embed">
-      <p class="cv-embed__link">
-        <a href="/yjhuang_cv.pdf?v=20260727c" target="_blank" rel="noopener">Download CV (PDF)</a>
-      </p>
+<div class="research-home">
+  <section class="rh-section" id="cv">
+    <h2>Curriculum Vitae</h2>
+    <p class="rh-more">
+      <a href="{{ R.cv_pdf }}" target="_blank" rel="noopener">Download CV (PDF)</a>
+    </p>
+    <div class="cv-embed">
       <iframe
         class="cv-embed__frame"
-        src="/yjhuang_cv.pdf?v=20260727c#toolbar=1&navpanes=0&view=FitH"
+        src="{{ R.cv_pdf }}#toolbar=1&navpanes=0&view=FitH"
         title="Yijun Huang CV">
       </iframe>
-    </section>
-    <section class="meetup-embed">
-      <div class="meetup-embed__label">Here to read the latest group meet up archive:</div>
-      <div class="meetup-embed__frame-wrap">
-        <iframe src="https://onedrive.live.com/embed?cid=0FB55663048A4742&amp;resid=FB55663048A4742%211376&amp;authkey=AKfjN27XWNBu2Hs&amp;em=2&amp;wdAr=1.7777777777777777" frameborder="0" title="Group meetup archive">这是嵌入 <a target="_blank" href="https://office.com">Microsoft Office</a> 演示文稿，由 <a target="_blank" href="https://office.com/webapps">Office</a> 提供支持。</iframe>
-      </div>
-    </section>
-
-  </div> <!-- End About Container -->
-  Last Updated: Jul 27, 2026
-</div> <!-- End Small Wrapper -->
-
-
-
-
+    </div>
+  </section>
+</div>
