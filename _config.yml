@@ -1,6 +1,6 @@
 # Site settings
 title: Yijun Huang
-description: 'Ph.D. candidate at CUHK MAE — LLM agents, digital twins, and cyber-physical AI for the built environment.'
+description: 'Ph.D. candidate at CUHK MAE. Applications of LLM agents in intelligent diagnostic systems.'
 permalink: ':title:output_ext'
 baseurl: ""
 url: "https://www.yjhuang.net"
@@ -26,7 +26,7 @@ highlight_theme: syntax-base16.monokai.dark # select a dark theme for the code h
 # Author settings
 author: Yijun Huang
 author-pic: Myself_Neon_grey.jpg
-about-author: Yijun Huang is a Ph.D. candidate in the Department of Mechanical and Automation Engineering (MAE) at The Chinese University of Hong Kong (CUHK), advised by Prof. Ben M. Chen. His research focuses on LLM agents, retrieval-augmented systems, and digital twins for cyber-physical applications in the built environment.
+about-author: Yijun Huang is a Ph.D. candidate in the Department of Mechanical and Automation Engineering (MAE) at The Chinese University of Hong Kong (CUHK). His research focuses on applications of LLM agents in intelligent diagnostic systems.
 # Contact links
 email: yjhuang@link.cuhk.edu.hk
 website: https://www.yjhuang.net

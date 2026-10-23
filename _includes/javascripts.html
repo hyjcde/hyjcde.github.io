@@ -40,10 +40,8 @@
     themeData.nightShift = nightShift;
     saveThemeData(themeData);
     html.dataset.theme = nightShift ? 'dark' : 'light';
-    if (nightShift) {
-        logo.setAttribute("src", "{{ logo_url_dark }}");
-    } else {
-        logo.setAttribute("src", "{{ logo_url }}");
+    if (logo && logo.tagName === "IMG") {
+        logo.setAttribute("src", nightShift ? "{{ logo_url_dark }}" : "{{ logo_url }}");
     }
     setTimeout(function() {
         sw.checked = nightShift ? true : false;

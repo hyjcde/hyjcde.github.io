@@ -1,22 +1,17 @@
 # Academic homepage content — edit here, not in HTML
 title: Ph.D. Candidate
 affiliation: Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong (CUHK)
-advisor: Prof. Ben M. Chen
 email: yjhuang@link.cuhk.edu.hk
-cv_pdf: /Yijun_Huang_CV.pdf?v=20260727g
+cv_pdf: /Yijun_Huang_CV.pdf?v=20261023
 cv_pdf_zh: /Yijun_Huang_CV_zh.pdf?v=20260727g
 cv_pdf_zh_label: 黄逸君_简历.pdf
 scholar: ""
 orcid: ""
 website: https://www.yjhuang.net
 
-interests:
-  - LLM agents & retrieval-augmented generation for cyber-physical systems
-  - Digital twins for the built environment and infrastructure inspection
-  - Embodied AI / UAV systems for sensing, monitoring, and decision support
-  - Trustworthy AI pipelines connecting models, simulation, and field data
-
 news:
+  - date: "2026"
+    text: "“Harnessing LLM-based multi-agent framework for scenario-aware building energy and environmental modelling” accepted by Engineering Applications of Artificial Intelligence."
   - date: Jul 2026
     text: Best Poster Presentation at Nexus Forum 2026 (Oxford) for HEAT-DT.
   - date: 2025–2026
@@ -25,12 +20,12 @@ news:
     text: Best Student Paper Award, IEEE ICCA 2025 (DefectGPT).
 
 selected_publications:
+  - authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
+    title: "Harnessing LLM-based multi-agent framework for scenario-aware building energy and environmental modelling"
+    venue: "Engineering Applications of Artificial Intelligence (accepted), 2026"
   - authors: "Y. Huang, Y. Li, J. Zhang, X. Chen, A. Lam, M.J. Skibniewski, B.M. Chen"
     title: "Asset-Centric and Propagation-Aware Retrieval-Augmented Generation for Building Defect Diagnosis and Asset Maintenance Decision Support"
     venue: "Automation in Construction (under review), 2026"
-  - authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
-    title: "Harnessing LLM-based multi-agent framework for scenario-aware building energy and environmental modelling"
-    venue: "Engineering Applications of Artificial Intelligence (under review), 2026"
   - authors: "Y. Huang, J. Zhang, X. Chen, A. Lam, B.M. Chen"
     title: "DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics"
     venue: "IEEE ICCA 2025 — Best Student Paper Award"

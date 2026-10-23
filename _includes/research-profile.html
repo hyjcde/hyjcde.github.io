@@ -8,7 +8,6 @@
     <h1 class="rh-hero__name">Yijun Huang</h1>
     <p class="rh-hero__role">{{ R.title }}</p>
     <p class="rh-hero__aff">{{ R.affiliation }}</p>
-    <p class="rh-hero__advisor">Advisor: {{ R.advisor }}</p>
     <p class="rh-hero__bio">{{ site.about-author }}</p>
     <ul class="rh-links">
       <li><a href="mailto:{{ R.email }}"><i class="fa fa-envelope-o" aria-hidden="true"></i> Email</a></li>
@@ -18,15 +17,6 @@
       {% if R.orcid and R.orcid != '' %}<li><a href="https://orcid.org/{{ R.orcid }}" target="_blank" rel="noopener">ORCID</a></li>{% endif %}
     </ul>
   </div>
-</section>
-
-<section class="rh-section">
-  <h2>Research Interests</h2>
-  <ul class="rh-interests">
-    {% for item in R.interests %}
-    <li>{{ item }}</li>
-    {% endfor %}
-  </ul>
 </section>
 
 <section class="rh-section">
