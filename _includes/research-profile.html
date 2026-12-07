@@ -8,6 +8,7 @@
     <h1 class="rh-hero__name">Yijun Huang</h1>
     <p class="rh-hero__role">{{ R.title }}</p>
     <p class="rh-hero__aff">{{ R.affiliation }}</p>
+    {% if R.advisor %}<p class="rh-hero__advisor">Advisor: {{ R.advisor }}</p>{% endif %}
     <p class="rh-hero__bio">{{ site.about-author }}</p>
     <ul class="rh-links">
       <li><a href="mailto:{{ R.email }}"><i class="fa fa-envelope-o" aria-hidden="true"></i> Email</a></li>
@@ -34,7 +35,7 @@
   <h2>News</h2>
   <ul class="rh-news">
     {% for item in R.news %}
-    <li><span class="rh-news__date">{{ item.date }}</span> {{ item.text }}</li>
+    <li><span class="rh-news__date">{{ item.date }}</span><span class="rh-news__text">{{ item.text }}</span></li>
     {% endfor %}
   </ul>
 </section>
@@ -47,24 +48,43 @@
     <li>
       <span class="rh-pubs__authors">{{ p.authors | replace: 'Y. Huang', '<b>Y. Huang</b>' }}</span>.
       “{{ p.title }},”
-      <span class="rh-pubs__venue">{{ p.venue }}</span>.{% if p.status and p.status != '' %} <span class="rh-pubs__status">[{{ p.status }}]</span>{% endif %}{% if p.doi and p.doi != '' %} <a class="rh-pubs__doi" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+      <span class="rh-pubs__venue">{{ p.venue }}</span>.{% if p.status %} <span class="rh-pubs__status">[{{ p.status }}]</span>{% endif %}{% if p.doi %} <a class="rh-pubs__doi" href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
     </li>
     {% endfor %}
   </ol>
   <p class="rh-more">
-    Full list in the <a href="{{ R.cv_pdf }}" target="_blank" rel="noopener">CV (PDF)</a>
-    {% if include.show_cv_anchor %}
-    · <a href="#cv">View CV below</a>
-    {% endif %}
+    Full list in the <a href="{{ R.cv_pdf }}" target="_blank" rel="noopener">CV (PDF)</a> / <a href="{{ relativebase }}about.html">View embedded CV</a>
   </p>
 </section>
 
 {% if R.ongoing_research %}
 <section class="rh-section">
-  <h2>Ongoing Clinical AI &amp; Monograph Works</h2>
+  <h2>Ongoing Clinical AI and Monograph Works</h2>
   <ul class="rh-interests">
     {% for item in R.ongoing_research %}
     <li><strong>{{ item.label }}:</strong> {{ item.text }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if R.awards %}
+<section class="rh-section" id="awards">
+  <h2>Honors and Awards</h2>
+  <ul class="rh-awards">
+    {% for item in R.awards %}
+    <li><span class="rh-news__date">{{ item.date }}</span><span class="rh-news__text">{{ item.text }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if R.education %}
+<section class="rh-section">
+  <h2>Education</h2>
+  <ul class="rh-news">
+    {% for item in R.education %}
+    <li><span class="rh-news__date">{{ item.date }}</span><span class="rh-news__text">{{ item.text }}</span></li>
     {% endfor %}
   </ul>
 </section>

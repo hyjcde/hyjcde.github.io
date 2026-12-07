@@ -1,14 +1,17 @@
 {% include calculate_relative_base.html %}
-{% assign R = site.data.research %}
+{% include escape-404.html %}
 
-<footer class="site-footer">
-  <div class="site-footer__inner">
-    <p class="site-footer__meta">&copy; {{ site.time | date: '%Y' }} {{ site.author }} &middot; {{ R.department }}, {{ R.institution }}</p>
-    <div class="site-footer__links">
-      <a href="mailto:{{ R.email }}">Email</a>
-      {% if R.scholar and R.scholar != '' %}<a href="https://scholar.google.com/citations?user={{ R.scholar }}" target="_blank" rel="noopener">Google Scholar</a>{% endif %}
-      <a href="{{ R.cv_pdf }}" target="_blank" rel="noopener">CV (EN)</a>
-      <a href="{{ R.cv_pdf_zh }}" target="_blank" rel="noopener">{{ R.cv_pdf_zh_label }}</a>
+<footer class="main-footer">
+  <div class="footer-wrapper">
+    <div class="copyright">
+      <p>{{ site.time | date: '%Y' }} &copy; {{ site.author }}</p>
+    </div>
+    <div class="footer-nav">
+      <a href="{{ relativebase }}">Home</a>
+      <span class="footer-sep">/</span>
+      <a href="{{ relativebase }}about.html">CV</a>
+      <span class="footer-sep">/</span>
+      <a href="{{ relativebase }}archive.html">Notes</a>
     </div>
   </div>
 </footer>

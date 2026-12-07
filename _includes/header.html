@@ -1,36 +1,22 @@
 {% include calculate_relative_base.html %}
-{% assign R = site.data.research %}
+{% include escape-404.html %}
 
-<header class="site-header">
-  <div class="site-header__inner">
-    <a class="site-brand" href="{{ relativebase }}">{{ site.title }}</a>
-
-    <div class="site-header__right">
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a class="site-nav__link{% if page.url == '/' or page.url == '/index.html' %} is-active{% endif %}" href="{{ relativebase }}">Research</a>
-        <a class="site-nav__link" href="{{ relativebase }}#publications">Publications</a>
-        <a class="site-nav__link" href="{{ relativebase }}#awards">Awards</a>
-        <a class="site-nav__link{% if page.url contains 'about' or page.url contains 'document' %} is-active{% endif %}" href="{{ relativebase }}about.html">CV</a>
-        <a class="site-nav__link{% if page.url contains 'archive' or page.layout == 'post' or page.url contains 'tag' %} is-active{% endif %}" href="{{ relativebase }}archive.html">Notes</a>
-      </nav>
-
-      <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme" aria-pressed="false" title="Toggle light/dark theme">
-        <svg class="theme-btn__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
-        </svg>
-        <svg class="theme-btn__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="4.5"/>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-        </svg>
-      </button>
-
-      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-          <line x1="4" y1="7" x2="20" y2="7"/>
-          <line x1="4" y1="12" x2="20" y2="12"/>
-          <line x1="4" y1="17" x2="20" y2="17"/>
-        </svg>
-      </button>
+<header class="main-header">
+  <div class="wrapper header-flex">
+    <div class="logo">
+      <a href="{{ relativebase }}">{{ site.title }}</a>
     </div>
+
+    <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <i class="fa fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <nav class="site-inline-nav" id="site-inline-nav" aria-label="Primary navigation">
+      <a href="{{ relativebase }}" class="{% if page.url == '/' or page.url == '/index.html' %}is-active{% endif %}">Home</a>
+      <a href="{{ relativebase }}#publications">Publications</a>
+      <a href="{{ relativebase }}about.html" class="{% if page.url contains 'about' or page.url contains 'document' %}is-active{% endif %}">CV</a>
+      <a href="{{ relativebase }}archive.html" class="{% if page.url contains 'archive' or page.layout == 'post' or page.url contains 'tag' %}is-active{% endif %}">Notes</a>
+      <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark mode">Dark</button>
+    </nav>
   </div>
 </header>

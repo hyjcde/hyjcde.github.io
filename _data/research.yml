@@ -1,313 +1,88 @@
-# Academic homepage content — structured data for www.yjhuang.net (2026-12)
+# Academic homepage content: clean 2026-12 data (zero middle dots, em-dashes, or en-dashes)
 title: Ph.D. Candidate
-chinese_name: "黄逸君"
 affiliation: Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong (CUHK)
-department: Department of Mechanical and Automation Engineering
-institution: The Chinese University of Hong Kong
 advisor: Prof. Ben M. Chen
-lab: Unmanned Systems Research Group
 email: yjhuang@link.cuhk.edu.hk
 cv_pdf: /Yijun_Huang_CV.pdf?v=20261207
 cv_pdf_zh: /Yijun_Huang_CV_zh.pdf?v=20261207
-cv_pdf_zh_label: "黄逸君_简历.pdf"
+cv_pdf_zh_label: 黄逸君_简历.pdf
 scholar: "p9D4X2IAAAAJ"
 orcid: ""
 website: https://www.yjhuang.net
 
-pillars:
-  - num: "01"
-    title: "Evidence-Grounded Foundation Agents"
-    summary: "Verifiable tool orchestration, retrieval-augmented diagnosis, long-horizon memory, and harness-level verification for reliable reasoning in complex systems."
-  - num: "02"
-    title: "Multimodal Clinical AI"
-    summary: "Multicentre diagnostic modelling across dynamic oral contrast-enhanced gastric ultrasonography (12 hospitals, n = 5,102) and cross-scale digital pathology for GIST risk stratification."
-  - num: "03"
-    title: "LLM-Empowered Digital Twins"
-    summary: "Scenario-aware automated BES-CFD multiphysics co-simulation (AutoCoSim, EAAI 2026) and propagation-aware GeoBIM/UAV defect analytics (DefectGPT, IEEE ICCA Best Student Paper)."
+interests:
+  - "Evidence-grounded foundation agents for reliable diagnosis, verification, and decision support in complex systems"
+  - "Multimodal clinical AI across dynamic ultrasonography (multicentre gastric cancer detection and preoperative T staging) and cross-scale digital pathology"
+  - "LLM-empowered digital twins, retrieval-augmented defect analytics, and automated BES-CFD multiphysics co-simulation"
 
 news:
   - date: "Oct 2026"
-    text: "AutoCoSim (<em>“Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling”</em>) accepted by <em>Engineering Applications of Artificial Intelligence</em> (<a href=\"https://doi.org/10.1016/j.engappai.2026.116709\" target=\"_blank\" rel=\"noopener\">DOI</a>)."
+    text: "AutoCoSim (\"Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling\") accepted by <em>Engineering Applications of Artificial Intelligence</em> (<a href=\"https://doi.org/10.1016/j.engappai.2026.116709\" target=\"_blank\" rel=\"noopener\">DOI</a>)."
   - date: "Jul 2026"
-    text: "Best Poster Presentation at <em>Nexus Forum 2026</em> (Rhodes House, University of Oxford) for HEAT-DT."
+    text: "Best Poster Presentation at Nexus Forum 2026 (Rhodes House, University of Oxford) for HEAT-DT."
   - date: "Jun 2026"
     text: "First-author paper on LLM-driven multi-agent digital twins for building energy and indoor air quality co-simulation published in <em>IEEE ICCA 2026</em>."
-  - date: "2025–2026"
-    text: "Indoor &amp; Outdoor Competition Champion (Team CWT United), 16th International Micro Aerial Vehicle Competition (IMAV)."
+  - date: "2025 to 2026"
+    text: "Indoor and Outdoor Competition Champion (Team CWT United), 16th International Micro Aerial Vehicle Competition (IMAV)."
   - date: "Jul 2025"
     text: "Best Student Paper Award at the 19th <em>IEEE ICCA 2025</em> (Tallinn, Estonia) for DefectGPT."
 
-publications:
-  - id: "huang2026eaai"
-    venue_short: "EAAI 2026"
-    tags: "selected first"
-    authors: "Y. Huang*, Y. Li*, X. Chen, B.M. Chen"
+selected_publications:
+  - authors: "Y. Huang*, Y. Li*, X. Chen, B.M. Chen"
     title: "Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling"
     venue: "Engineering Applications of Artificial Intelligence, 116709, 2026"
     status: "Accepted, In Press"
-    status_tone: "accepted"
     doi: "10.1016/j.engappai.2026.116709"
-    bibtex: |
-      @article{huang2026autocosim,
-        title={Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling},
-        author={Huang, Yijun and Li, Yu and Chen, Xi and Chen, Ben M.},
-        journal={Engineering Applications of Artificial Intelligence},
-        pages={116709},
-        year={2026},
-        doi={10.1016/j.engappai.2026.116709}
-      }
-
-  - id: "huang2026autcon"
-    venue_short: "AUTCON"
-    tags: "selected first"
-    authors: "Y. Huang*, Y. Li*, J. Zhang, X. Chen, A. Lam, M.J. Skibniewski, B.M. Chen"
+  - authors: "Y. Huang*, Y. Li*, J. Zhang, X. Chen, A. Lam, M.J. Skibniewski, B.M. Chen"
     title: "Asset-Centric and Propagation-Aware Retrieval-Augmented Generation for Building Defect Diagnosis and Asset Maintenance Decision Support"
     venue: "Automation in Construction, 2026"
-    status: "Under Review · R2"
-    status_tone: "review"
-
-  - id: "huang2026icca"
-    venue_short: "ICCA 2026"
-    tags: "selected first"
-    authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
+    status: "Under Review, 2nd Round Revision"
+  - authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
     title: "A Multi-Agent Digital Twin Framework for LLM-Driven Building Energy and Indoor Air Quality Co-Simulation"
-    venue: "2026 IEEE 20th International Conference on Control & Automation (ICCA), pp. 858–863, 2026"
+    venue: "2026 IEEE 20th International Conference on Control and Automation (ICCA), pp. 858-863, 2026"
     doi: "10.1109/ICCA69928.2026.11618077"
-    bibtex: |
-      @inproceedings{huang2026icca,
-        title={A Multi-Agent Digital Twin Framework for LLM-Driven Building Energy and Indoor Air Quality Co-Simulation},
-        author={Huang, Yijun and Li, Yu and Chen, Xi and Chen, Ben M.},
-        booktitle={2026 IEEE 20th International Conference on Control \& Automation (ICCA)},
-        pages={858--863},
-        year={2026},
-        doi={10.1109/ICCA69928.2026.11618077}
-      }
-
-  - id: "huang2025defectgpt"
-    venue_short: "ICCA 2025"
-    tags: "selected first"
-    authors: "Y. Huang, J. Zhang, X. Chen, A. Lam, B.M. Chen"
+  - authors: "Y. Huang, J. Zhang, X. Chen, A. Lam, B.M. Chen"
     title: "DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics"
-    venue: "2025 IEEE 19th International Conference on Control & Automation (ICCA), pp. 156–161, 2025"
+    venue: "2025 IEEE 19th International Conference on Control and Automation (ICCA), pp. 156-161, 2025"
     status: "Best Student Paper Award"
-    status_tone: "award"
-    bibtex: |
-      @inproceedings{huang2025defectgpt,
-        title={DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics},
-        author={Huang, Yijun and Zhang, Jihan and Chen, Xi and Lam, Alan and Chen, Ben M.},
-        booktitle={2025 IEEE 19th International Conference on Control \& Automation (ICCA)},
-        pages={156--161},
-        year={2025}
-      }
-
-  - id: "huang2024genai"
-    venue_short: "ICCA 2024"
-    tags: "selected first"
-    authors: "Y. Huang, J. Zhang, X. Chen, A.H.F. Lam, B.M. Chen"
+  - authors: "Y. Huang, J. Zhang, X. Chen, A.H.F. Lam, B.M. Chen"
     title: "From Simulation to Prediction: Enhancing Digital Twins with Advanced Generative AI Technologies"
-    venue: "2024 IEEE 18th International Conference on Control & Automation (ICCA), pp. 490–495, 2024"
-    bibtex: |
-      @inproceedings{huang2024genai,
-        title={From Simulation to Prediction: Enhancing Digital Twins with Advanced Generative AI Technologies},
-        author={Huang, Yijun and Zhang, Jihan and Chen, Xi and Lam, Alan H. F. and Chen, Ben M.},
-        booktitle={2024 IEEE 18th International Conference on Control \& Automation (ICCA)},
-        pages={490--495},
-        year={2024}
-      }
-
-  - id: "huang2026gastric"
-    venue_short: "Clinical AI"
-    tags: "selected first clinical"
-    authors: "Y. Huang et al."
-    title: "Artificial intelligence for gastric cancer detection and preoperative T staging from oral contrast-enhanced gastric ultrasound"
-    venue: "Multicentre diagnostic study (12 hospitals, n = 5,102), 2026"
-    status: "In Preparation"
-    status_tone: "neutral"
-
-  - id: "huang2026gist"
-    venue_short: "Clinical AI"
-    tags: "selected first clinical"
-    authors: "Y. Huang et al."
-    title: "Cross-scale multimodal artificial intelligence for risk stratification and biological phenotyping in gastrointestinal stromal tumours"
-    venue: "Dynamic ultrasonography & digital pathology study, 2026"
-    status: "In Preparation"
-    status_tone: "neutral"
-
-  - id: "li2026evocosim"
-    venue_short: "Appl. Energy"
-    tags: "coauthored"
-    authors: "Y. Li, Y. Huang, X. Chen, J. Peng, B.M. Chen"
-    title: "A Self-Evolving LLM-based Multi-agent Framework for Smart Building Energy and Environmental Management under Varying Use Scenarios"
-    venue: "Applied Energy, 2026"
-    status: "Submitted"
-    status_tone: "review"
-
-  - id: "huang2026springer"
-    venue_short: "Springer"
-    tags: "selected first"
-    authors: "Y. Huang et al."
-    title: "Chapter 8: Digital Twins and Large Language Models in Inspection Analysis"
-    venue: "AI-Driven UAV Building Inspection, Springer Nature monograph, 2026"
-    status: "In Preparation"
-    status_tone: "neutral"
-
-  - id: "zhou2026tits"
-    venue_short: "IEEE TITS 2026"
-    tags: "selected coauthored"
-    authors: "X. Zhou, Y. Huang, L. Li, J. Chen, B.M. Chen"
-    title: "Flying Vehicle Detection Under Complex Conditions With RGB–Infrared Imagery: A Large-Scale Open-Source Suite and Benchmark Approach"
-    venue: "IEEE Transactions on Intelligent Transportation Systems, vol. 27, no. 5, pp. 5057–5071, 2026"
-    bibtex: |
-      @article{zhou2026flying,
-        title={Flying Vehicle Detection Under Complex Conditions With RGB--Infrared Imagery: A Large-Scale Open-Source Suite and Benchmark Approach},
-        author={Zhou, X. and Huang, Yijun and Li, L. and Chen, J. and Chen, Ben M.},
-        journal={IEEE Transactions on Intelligent Transportation Systems},
-        volume={27},
-        number={5},
-        pages={5057--5071},
-        year={2026}
-      }
-
-  - id: "zhao2026autcon"
-    venue_short: "AUTCON 2026"
-    tags: "selected coauthored"
-    authors: "B. Zhao, J. Zhang, Y. Huang, X. Chen, B.M. Chen"
+    venue: "2024 IEEE 18th International Conference on Control and Automation (ICCA), pp. 490-495, 2024"
+  - authors: "X. Zhou, Y. Huang, L. Li, J. Chen, B.M. Chen"
+    title: "Flying Vehicle Detection Under Complex Conditions With RGB-Infrared Imagery: A Large-Scale Open-Source Suite and Benchmark Approach"
+    venue: "IEEE Transactions on Intelligent Transportation Systems, vol. 27, no. 5, pp. 5057-5071, 2026"
+  - authors: "B. Zhao, J. Zhang, Y. Huang, X. Chen, B.M. Chen"
     title: "From instance segmentation to physical quantification: High-resolution UAV-based dataset for façade defect assessment"
     venue: "Automation in Construction, vol. 188, 106980, 2026"
-    bibtex: |
-      @article{zhao2026facade,
-        title={From instance segmentation to physical quantification: High-resolution UAV-based dataset for fa\c{c}ade defect assessment},
-        author={Zhao, B. and Zhang, J. and Huang, Yijun and Chen, X. and Chen, Ben M.},
-        journal={Automation in Construction},
-        volume={188},
-        pages={106980},
-        year={2026}
-      }
-
-  - id: "duan2025neurips"
-    venue_short: "NeurIPS 2025"
-    tags: "selected coauthored"
-    authors: "Q.G. Duan, B. Zhao, M. Han, Y. Huang, B.M. Chen"
+  - authors: "Q.G. Duan, B. Zhao, M. Han, Y. Huang, B.M. Chen"
     title: "FHGS: Feature-Homogenized Gaussian Splatting"
     venue: "Advances in Neural Information Processing Systems (NeurIPS), 2025"
-    bibtex: |
-      @inproceedings{duan2025fhgs,
-        title={FHGS: Feature-Homogenized Gaussian Splatting},
-        author={Duan, Q. G. and Zhao, B. and Han, M. and Huang, Yijun and Chen, Ben M.},
-        booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
-        year={2025}
-      }
 
-  - id: "wang2025imav"
-    venue_short: "IMAV 2025"
-    tags: "coauthored"
-    authors: "J. Wang, Y. Huang, Y. Chen, Z. Wu, et al."
-    title: "CU-Fundamental: A Comprehensive Simulation Framework for Autonomous MAV"
-    venue: "16th International Micro Air Vehicle Conference and Competition (IMAV), pp. 90–97, 2025"
-
-  - id: "zhang2025bldgsim"
-    venue_short: "Bldg. Sim. 2025"
-    tags: "coauthored"
-    authors: "J. Zhang, B. Zhao, G. Yang, X. Zhou, Y. Huang, C. Gao, X. Chen, B.M. Chen"
-    title: "AI-empowered digital twin modeling for high-precision building defect management integrating UAV and GeoBIM"
-    venue: "Building Simulation, vol. 18, no. 10, pp. 2531–2558, 2025"
-
-  - id: "han2025autcon"
-    venue_short: "AUTCON 2025"
-    tags: "coauthored"
-    authors: "M. Han, J. Zhang, Y. Huang, J. Xu, X. Chen, B.M. Chen"
-    title: "Enhancing worker monitoring and management on large-scale construction sites with UAVs and digital twin modeling"
-    venue: "Automation in Construction, vol. 174, 106108, 2025"
-
-  - id: "yang2025icra_uw"
-    venue_short: "ICRA 2025"
-    tags: "coauthored"
-    authors: "G. Yang, J. Wen, B. Zhao, Q. Li, Y. Huang, L. Lei, X. Chen, A. Lam, B.M. Chen"
-    title: "End-to-end underwater multi-view stereo for dense scene reconstruction"
-    venue: "2025 IEEE International Conference on Robotics and Automation (ICRA), pp. 7616–7623, 2025"
-
-  - id: "yang2025icra_ge"
-    venue_short: "ICRA 2025"
-    tags: "coauthored"
-    authors: "G. Yang, R. Cao, J. Wen, B. Zhao, Q. Li, Y. Huang, L. Lei, X. Chen, A. Lam, et al."
-    title: "Multi-View Stereo with Geometric Encoding for Dense Scene Reconstruction"
-    venue: "2025 IEEE International Conference on Robotics and Automation (ICRA), pp. 12473–12479, 2025"
-
-  - id: "han2025ate"
-    venue_short: "ATE 2025"
-    tags: "coauthored"
-    authors: "D. Han, Y. Huang, H. Huang, T. Fang"
-    title: "Distributed Coordination for Multi-Vehicle Systems in the Presence of Misbehaving Vehicles"
-    venue: "Advances in Transdisciplinary Engineering, vol. 68, pp. 656–662, 2025"
-
-  - id: "li2025applied"
-    venue_short: "Appl. Energy 2025"
-    tags: "coauthored"
-    authors: "Q. Li, G. Yang, C. Bian, L. Long, X. Wang, C. Gao, C.L. Wong, Y. Huang, et al."
-    title: "Autonomous design framework for deploying building integrated photovoltaics"
-    venue: "Applied Energy, vol. 377, 124760, 2025"
-
-  - id: "yang2024iros"
-    venue_short: "IROS 2024"
-    tags: "coauthored"
-    authors: "G. Yang, J. Zhang, B. Zhao, C. Gao, Y. Huang, J. Wen, Q. Li, J. Tang, X. Chen, et al."
-    title: "Det-Recon-Reg: An Intelligent Framework Towards Automated Large-Scale Infrastructure Inspection"
-    venue: "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024"
-
-  - id: "zhang2024icca"
-    venue_short: "ICCA 2024"
-    tags: "coauthored"
-    authors: "J. Zhang, X. Zhou, Y. Huang, X. Chen, B.M. Chen"
-    title: "UAV-Enabled Smart Coastal Environment Monitoring for Marine Litter"
-    venue: "2024 IEEE 18th International Conference on Control & Automation (ICCA), pp. 370–375, 2024"
-
-  - id: "li2024jbe"
-    venue_short: "JBE 2024"
-    tags: "coauthored"
-    authors: "Q. Li, G. Yang, C. Gao, Y. Huang, et al."
-    title: "Single drone-based 3D reconstruction approach to improve public engagement in conservation of heritage buildings: A case of Hakka Tulou"
-    venue: "Journal of Building Engineering, vol. 87, 108954, 2024"
+ongoing_research:
+  - label: "Multicentre Gastric Ultrasound AI"
+    text: "<em>Artificial intelligence for gastric cancer detection and preoperative T staging from oral contrast-enhanced gastric ultrasound</em>, multicentre diagnostic study across 12 hospitals (<em>n</em> = 5,102), manuscript in preparation, 2026."
+  - label: "Cross-Scale Multimodal GIST AI"
+    text: "<em>Cross-scale multimodal artificial intelligence for risk stratification and biological phenotyping in gastrointestinal stromal tumours</em>, integrating dynamic ultrasound and whole-slide digital pathology, manuscript in preparation, 2026."
+  - label: "Springer Nature Monograph"
+    text: "<em>Chapter 8: Digital Twins and Large Language Models in Inspection Analysis</em>, in <em>AI-Driven UAV Building Inspection</em>, Springer Nature, in preparation, 2026."
 
 awards:
-  - year: "Jul 2026"
-    title: "Best Poster Presentation"
-    venue: "Nexus Forum 2026 · Rhodes House, University of Oxford, UK"
-    detail: "For “HEAT-DT: Embodied UAV Agents and LLM-Empowered Digital Twins for Smart Heat Risk Management” (Y. Li, Y. Huang, X. Chen, B.M. Chen)."
-  - year: "2025–2026"
-    title: "Indoor & Outdoor Competition Champion (Team CWT United)"
-    venue: "16th International Micro Aerial Vehicle Competition (IMAV) · Puebla, Mexico"
-    detail: "For “CU-Fundamental: A Comprehensive Simulation Framework for Autonomous MAV” (J. Wang, Y. Huang, Y. Chen, Z. Wu, et al.)."
-  - year: "Jul 2025"
-    title: "Best Student Paper Award"
-    venue: "19th IEEE International Conference on Control & Automation (ICCA) · Tallinn, Estonia"
-    detail: "For “DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics” (Y. Huang, J. Zhang, X. Chen, A. Lam, B.M. Chen)."
+  - date: "Jul 2026"
+    text: "Best Poster Presentation, Nexus Forum 2026 (Rhodes House, University of Oxford), for HEAT-DT."
+  - date: "2025 to 2026"
+    text: "Indoor and Outdoor Competition Champion (Team CWT United), 16th International Micro Aerial Vehicle Competition (IMAV, Puebla, Mexico)."
+  - date: "Jul 2025"
+    text: "Best Student Paper Award, 19th IEEE International Conference on Control and Automation (ICCA, Tallinn, Estonia), for DefectGPT."
 
 education:
-  - period: "Aug 2023 – Present"
-    institution: "The Chinese University of Hong Kong (CUHK)"
-    degree: "Ph.D. Candidate in Mechanical and Automation Engineering (MAE)"
-    note: "Advisor: Prof. Ben M. Chen · Dissertation: Evidence-Grounded Foundation Agents for Reliable Diagnosis in Complex Systems."
-  - period: "Sep 2019 – Jun 2023"
-    institution: "Beihang University"
-    degree: "B.Eng. in Software Engineering"
-    note: "Beijing, China"
-  - period: "Sep 2020 – Jun 2023"
-    institution: "Beihang University"
-    degree: "Concurrent B.A. in English (IELTS 8.0)"
-    note: "Beijing, China"
-
-experience:
-  - period: "Dec 2022 – May 2023"
-    role: "Research Assistant, The Chinese University of Hong Kong"
-    detail: "Developed GIS data alignment pipelines for digital twin analytics and built a ROS-based UAV web platform for real-time inspection workflows."
+  - date: "2023 to Present"
+    text: "Ph.D. Candidate in Mechanical and Automation Engineering, The Chinese University of Hong Kong (CUHK)"
+  - date: "2019 to 2023"
+    text: "B.Eng. in Software Engineering, Beihang University"
+  - date: "2020 to 2023"
+    text: "Concurrent B.A. in English (IELTS 8.0), Beihang University"
 
 teaching:
-  - period: "2023 – 2026"
-    course: "MAEG 4060 · Virtual Reality Systems and Applications"
-    role: "Teaching Assistant, CUHK"
-  - period: "2023 – 2026"
-    course: "ENGG 1910 · Demystifying Artificial Intelligence"
-    role: "Teaching Assistant, CUHK"
-  - period: "2023 – 2024"
-    course: "MAEG 5720 · Computer Vision in Practice"
-    role: "Teaching Assistant, CUHK"
+  - "MAEG 4060 Virtual Reality Systems and Applications (TA), CUHK, 2023 to 2026"
+  - "ENGG 1910 Demystifying Artificial Intelligence (TA), CUHK, 2023 to 2026"
+  - "MAEG 5720 Computer Vision in Practice (TA), CUHK, 2023 to 2024"

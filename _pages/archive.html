@@ -1,24 +1,22 @@
 ---
-layout: academic
+layout: menu-page
 title: Notes
 permalink: archive:output_ext
 ---
 {% include calculate_relative_base.html %}
 
-<section class="ac-archive-header">
-  <h1>Notes &amp; Technical Writing</h1>
-  <p>Earlier technical notes, literature logs, and research essays ({{ site.posts | size }} entries).</p>
-</section>
-
-<ul class="ac-archive-list">
-  {% for post in site.posts %}
-  {% include remove_double_slash.html %}
-  <li class="ac-archive-item">
-    <span class="ac-archive-item__date">{{ post.date | date: "%Y-%m" }}</span>
-    <a class="ac-archive-item__title" href="{{ post_url }}">{{ post.title }}</a>
-    {% if post.tags and post.tags.size > 0 %}
-    <span class="ac-archive-item__tag">{{ post.tags | first }}</span>
-    {% endif %}
-  </li>
-  {% endfor %}
-</ul>
+<div class="research-home">
+  <section class="rh-section">
+    <h2>Notes and Writing</h2>
+    <p class="rh-more">Technical notes, literature logs, and earlier essays ({{ site.posts | size }} entries).</p>
+    <ul class="rh-blog-list">
+      {% for post in site.posts %}
+      {% include remove_double_slash.html %}
+      <li>
+        <a href="{{ post_url }}">{{ post.title }}</a>
+        <span class="rh-blog-list__date">{{ post.date | date: "%Y-%m" }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
