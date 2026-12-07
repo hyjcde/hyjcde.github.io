@@ -3,42 +3,42 @@
 /* Main Color palette and fonts */
 
 html {
-  --accent:       #DB504A;    /* accent     */
-  --accent-dark:  #4e3e51;    /* accent 2   */
-  --main:         #326273;    /* main color */
-  --main-dim:     #879dab;    /* dimmed version of main color */
-  --text:         #2B323B;
-  --grey1:        #5F5E58;
-  --grey2:        #8D897C;
-  --grey3:        #B4B3A7;
-  --grey4:        #DAD7D2;
-  --grey5:        #F0EFED;
-  --background:   #ffffff;
-  --shadow:       rgba(32,30,30,.3);
+  --accent:       #1E4E5F;    /* academic slate-teal */
+  --accent-dark:  #18181B;    /* primary heading ink */
+  --main:         #1E4E5F;    /* primary link/action */
+  --main-dim:     #E5E2DC;    /* subtle structural surface */
+  --text:         #18181B;
+  --grey1:        #52525B;
+  --grey2:        #71717A;
+  --grey3:        #A1A1AA;
+  --grey4:        #E5E2DC;
+  --grey5:        #F3F1EC;
+  --background:   #FAF9F6;
+  --shadow:       rgba(24,24,27,.08);
   --github:       #333;
-  --font1: 'Lora', charter, Georgia, Cambria, 'Times New Roman', Times, serif;/* body text */
-  --font2: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* headers and titles   */
+  --font1: 'Newsreader', Georgia, Cambria, 'Times New Roman', Times, serif;/* body text */
+  --font2: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; /* headers and titles   */
   --font1-light:      400;
   --font1-regular:    400;
   --font1-bold:       600;
-  --font2-light:      200;
-  --font2-regular:    400;
-  --font2-bold:       700;
+  --font2-light:      400;
+  --font2-regular:    500;
+  --font2-bold:       600;
 }
 
 html[data-theme="dark"]  {
-  --accent:       #d14c47;    /* accent     */
-  --accent-dark:  #DBBEA1;    /* accent 2   */
-  --main:         #5F8081;    /* main color */
-  --main-dim:     #333D47;    /* dimmed version of main color */
-  --text:         #CBCCCD;
-  --grey1:        #B1B1AE;
-  --grey2:        #959692;
-  --grey3:        #7C7E7B;
-  --grey4:        #636564;
-  --grey5:        #3B3D40;
-  --background:   #2B323B;
-  --shadow:       rgba(0,0,0,.3);
+  --accent:       #7BB4C9;    /* soft slate-teal dark */
+  --accent-dark:  #ECECE8;    /* heading ink */
+  --main:         #7BB4C9;    /* link/action */
+  --main-dim:     #272A30;    /* subtle structural surface */
+  --text:         #ECECE8;
+  --grey1:        #B4B6BD;
+  --grey2:        #848791;
+  --grey3:        #63656D;
+  --grey4:        #272A30;
+  --grey5:        #202329;
+  --background:   #111214;
+  --shadow:       rgba(0,0,0,.35);
   --github:       #000;
 }
 

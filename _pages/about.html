@@ -1,28 +1,31 @@
 ---
-layout: menu-page
-title: About
+layout: academic
+title: CV
 permalink: about:output_ext
 ---
-{% include calculate_relative_base.html %}
-{% include escape-404.html %}
 {% assign R = site.data.research %}
 
-<div class="research-home">
-  {% include research-profile.html show_cv_anchor=true %}
+<section class="ac-cv-header" id="cv">
+  <div>
+    <h1 class="ac-cv-header__title">Curriculum Vitae</h1>
+    <p class="ac-cv-header__desc">{{ site.author }} &middot; {{ R.title }}, {{ R.department }}, {{ R.institution }} &middot; Updated Dec 2026</p>
+  </div>
 
-  <section class="rh-section" id="cv">
-    <h2>Curriculum Vitae</h2>
-    <p class="rh-more">
-      <a href="{{ R.cv_pdf }}" target="_blank" rel="noopener">Yijun_Huang_CV.pdf</a>
-      ·
-      <a href="{{ R.cv_pdf_zh }}" target="_blank" rel="noopener">{{ R.cv_pdf_zh_label }}</a>
-    </p>
-    <div class="cv-embed">
-      <iframe
-        class="cv-embed__frame"
-        src="{{ R.cv_pdf }}#toolbar=1&navpanes=0&view=FitH"
-        title="Yijun Huang CV">
-      </iframe>
+  <div class="ac-cv-controls">
+    <div class="ac-pub-tabs" role="tablist" aria-label="CV language">
+      <button type="button" class="ac-pub-tab ac-cv-tab is-active" data-cv-src="{{ R.cv_pdf }}" role="tab" aria-selected="true">English CV</button>
+      <button type="button" class="ac-pub-tab ac-cv-tab" data-cv-src="{{ R.cv_pdf_zh }}" role="tab" aria-selected="false">中文简历</button>
     </div>
-  </section>
+    <a class="ac-btn ac-btn--primary" href="{{ R.cv_pdf }}" target="_blank" rel="noopener">Open EN PDF</a>
+    <a class="ac-btn" href="{{ R.cv_pdf_zh }}" target="_blank" rel="noopener">打开中文 PDF</a>
+  </div>
+</section>
+
+<div class="ac-cv-frame-wrap">
+  <iframe
+    id="cv-frame"
+    class="ac-cv-frame"
+    src="{{ R.cv_pdf }}#toolbar=1&navpanes=0&view=FitH"
+    title="Yijun Huang Curriculum Vitae">
+  </iframe>
 </div>
