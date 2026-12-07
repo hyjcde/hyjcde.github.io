@@ -2,42 +2,68 @@
 title: Ph.D. Candidate
 affiliation: Department of Mechanical and Automation Engineering, The Chinese University of Hong Kong (CUHK)
 email: yjhuang@link.cuhk.edu.hk
-cv_pdf: /Yijun_Huang_CV.pdf?v=20261023
-cv_pdf_zh: /Yijun_Huang_CV_zh.pdf?v=20261023
+cv_pdf: /Yijun_Huang_CV.pdf?v=20261207
+cv_pdf_zh: /Yijun_Huang_CV_zh.pdf?v=20261207
 cv_pdf_zh_label: 黄逸君_简历.pdf
-scholar: ""
+scholar: "p9D4X2IAAAAJ"
 orcid: ""
 website: https://www.yjhuang.net
 
+interests:
+  - "Evidence-grounded foundation agents for reliable diagnosis, verification, and decision support in complex systems"
+  - "Multimodal clinical AI across dynamic ultrasonography (multicentre gastric cancer detection & preoperative T staging) and cross-scale digital pathology"
+  - "LLM-empowered digital twins, retrieval-augmented defect analytics, and automated BES-CFD multiphysics co-simulation"
+
 news:
-  - date: "2026"
-    text: "“Harnessing LLM-based multi-agent framework for scenario-aware building energy and environmental modelling” accepted by Engineering Applications of Artificial Intelligence."
-  - date: Jul 2026
-    text: Best Poster Presentation at Nexus Forum 2026 (Oxford) for HEAT-DT.
-  - date: 2025–2026
-    text: Indoor & Outdoor Competition Champion (Team CWT United), IMAV 2025.
-  - date: 2025
-    text: Best Student Paper Award, IEEE ICCA 2025 (DefectGPT).
+  - date: "Oct 2026"
+    text: "AutoCoSim (“Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling”) accepted by <em>Engineering Applications of Artificial Intelligence</em> (<a href=\"https://doi.org/10.1016/j.engappai.2026.116709\" target=\"_blank\" rel=\"noopener\">DOI</a>)."
+  - date: "Jul 2026"
+    text: "Best Poster Presentation at Nexus Forum 2026 (Rhodes House, University of Oxford) for HEAT-DT."
+  - date: "Jun 2026"
+    text: "First-author paper on LLM-driven multi-agent digital twins for building energy and indoor air quality co-simulation published in <em>IEEE ICCA 2026</em>."
+  - date: "2025–2026"
+    text: "Indoor &amp; Outdoor Competition Champion (Team CWT United), 16th International Micro Aerial Vehicle Competition (IMAV)."
+  - date: "Jul 2025"
+    text: "Best Student Paper Award at the 19th <em>IEEE ICCA 2025</em> (Tallinn, Estonia) for DefectGPT."
 
 selected_publications:
-  - authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
-    title: "Harnessing LLM-based multi-agent framework for scenario-aware building energy and environmental modelling"
-    venue: "Engineering Applications of Artificial Intelligence (accepted), 2026"
-  - authors: "Y. Huang, Y. Li, J. Zhang, X. Chen, A. Lam, M.J. Skibniewski, B.M. Chen"
+  - authors: "Y. Huang*, Y. Li*, X. Chen, B.M. Chen"
+    title: "Harnessing a large language model multi-agent framework for scenario-aware building energy and environmental modelling"
+    venue: "Engineering Applications of Artificial Intelligence, 116709, 2026"
+    status: "Accepted, In Press"
+    doi: "10.1016/j.engappai.2026.116709"
+  - authors: "Y. Huang*, Y. Li*, J. Zhang, X. Chen, A. Lam, M.J. Skibniewski, B.M. Chen"
     title: "Asset-Centric and Propagation-Aware Retrieval-Augmented Generation for Building Defect Diagnosis and Asset Maintenance Decision Support"
-    venue: "Automation in Construction (under review), 2026"
+    venue: "Automation in Construction, 2026"
+    status: "Under Review (2nd Round Revision)"
+  - authors: "Y. Huang, Y. Li, X. Chen, B.M. Chen"
+    title: "A Multi-Agent Digital Twin Framework for LLM-Driven Building Energy and Indoor Air Quality Co-Simulation"
+    venue: "2026 IEEE 20th International Conference on Control & Automation (ICCA), pp. 858–863, 2026"
+    doi: "10.1109/ICCA69928.2026.11618077"
   - authors: "Y. Huang, J. Zhang, X. Chen, A. Lam, B.M. Chen"
     title: "DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics"
-    venue: "IEEE ICCA 2025 — Best Student Paper Award"
-  - authors: "B. Zhao, J. Zhang, Y. Huang, X. Chen, B.M. Chen"
-    title: "From instance segmentation to physical quantification: High-resolution UAV-based dataset for facade defect assessment"
-    venue: "Automation in Construction, 2026"
-  - authors: "Q.G. Duan, B. Zhao, M. Han, Y. Huang, B.M. Chen"
-    title: "FHGS: Feature-Homogenized Gaussian Splatting"
-    venue: "NeurIPS 2025"
+    venue: "2025 IEEE 19th International Conference on Control & Automation (ICCA), pp. 156–161, 2025"
+    status: "Best Student Paper Award"
   - authors: "Y. Huang, J. Zhang, X. Chen, A.H.F. Lam, B.M. Chen"
     title: "From Simulation to Prediction: Enhancing Digital Twins with Advanced Generative AI Technologies"
-    venue: "IEEE ICCA 2024"
+    venue: "2024 IEEE 18th International Conference on Control & Automation (ICCA), pp. 490–495, 2024"
+  - authors: "X. Zhou, Y. Huang, L. Li, J. Chen, B.M. Chen"
+    title: "Flying Vehicle Detection Under Complex Conditions With RGB–Infrared Imagery: A Large-Scale Open-Source Suite and Benchmark Approach"
+    venue: "IEEE Transactions on Intelligent Transportation Systems, vol. 27, no. 5, pp. 5057–5071, 2026"
+  - authors: "B. Zhao, J. Zhang, Y. Huang, X. Chen, B.M. Chen"
+    title: "From instance segmentation to physical quantification: High-resolution UAV-based dataset for façade defect assessment"
+    venue: "Automation in Construction, vol. 188, 106980, 2026"
+  - authors: "Q.G. Duan, B. Zhao, M. Han, Y. Huang, B.M. Chen"
+    title: "FHGS: Feature-Homogenized Gaussian Splatting"
+    venue: "Advances in Neural Information Processing Systems (NeurIPS), 2025"
+
+ongoing_research:
+  - label: "Multicentre Gastric Ultrasound AI"
+    text: "<em>Artificial intelligence for gastric cancer detection and preoperative T staging from oral contrast-enhanced gastric ultrasound</em> — multicentre diagnostic study across 12 hospitals (<em>n</em> = 5,102), manuscript in preparation, 2026."
+  - label: "Cross-Scale Multimodal GIST AI"
+    text: "<em>Cross-scale multimodal artificial intelligence for risk stratification and biological phenotyping in gastrointestinal stromal tumours</em> — integrating dynamic ultrasound and whole-slide digital pathology, manuscript in preparation, 2026."
+  - label: "Springer Nature Monograph"
+    text: "<em>Chapter 8: Digital Twins and Large Language Models in Inspection Analysis</em>, in <em>AI-Driven UAV Building Inspection</em> (Springer Nature, in preparation, 2026)."
 
 teaching:
   - "MAEG 4060 Virtual Reality Systems and Applications (TA), CUHK, 2023–2026"

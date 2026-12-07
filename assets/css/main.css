@@ -2331,6 +2331,27 @@ a.read-more:hover {
   color: var(--grey1);
 }
 
+.rh-pubs__note {
+  font-size: 0.88rem;
+  color: var(--grey1);
+  margin: -0.35rem 0 0.75rem;
+}
+
+.rh-pubs__status {
+  font-weight: 600;
+  color: var(--accent-dark);
+  font-style: normal;
+  margin-left: 0.25rem;
+}
+
+.rh-pubs__doi {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--main);
+  margin-left: 0.3rem;
+  text-decoration: underline;
+}
+
 .rh-more {
   margin: 0.75rem 0 0;
   font-size: 0.95rem;
