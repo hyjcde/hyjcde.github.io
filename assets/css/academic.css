@@ -54,6 +54,12 @@ body.ac-body {
   color: var(--ink-muted);
 }
 
+.ac-section__sub a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* Hero Section */
 .ac-hero {
   display: grid;
@@ -501,6 +507,8 @@ html[data-theme="dark"] .ac-pillar:hover {
   font-size: 0.76rem;
   line-height: 1.5;
   color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
   overflow-x: auto;
 }
 

@@ -204,11 +204,14 @@ html {
 .nav-toggle svg {
   width: 16px;
   height: 16px;
-  display: block;
 }
 
 .theme-btn__sun {
   display: none;
+}
+
+.theme-btn__moon {
+  display: block;
 }
 
 html[data-theme="dark"] .theme-btn__sun {
